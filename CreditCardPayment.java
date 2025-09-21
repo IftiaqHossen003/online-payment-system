@@ -5,6 +5,6 @@ public class CreditCardPayment {
     }
 
     public String getPaymentDate() {
-        return "YYYY-MM-DD";
+        return "YYYY-MM---DD";
     }
 }
